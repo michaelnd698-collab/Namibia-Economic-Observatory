@@ -250,7 +250,7 @@ function createTradeChart() {
                    15.96,
                    16.15,
                    16.32,
-                   16.60 
+                   16.74 
                 ],
 
                 borderColor: "#009966",
