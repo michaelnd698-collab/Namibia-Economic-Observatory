@@ -130,7 +130,7 @@ function createInflationChart() {
                     4.4,
                     5.0,
                     5.4,
-                    5.6
+                    6.5
                 ],
 
                 borderColor: "#dc2626",
