@@ -113,7 +113,8 @@ function createInflationChart() {
                "Jul",
                "Aug",
                "Sep",
-               "Oct"
+               "Oct",
+               "Nov"
             ],
 
             datasets: [{
@@ -130,6 +131,7 @@ function createInflationChart() {
                     4.4,
                     5.0,
                     5.4,
+                    5.6,
                     6.5
                 ],
 
