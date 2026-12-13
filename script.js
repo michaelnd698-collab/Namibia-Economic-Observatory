@@ -695,85 +695,99 @@ function previousGalleryImage() {
         NACA: {
             name: "Zambezi",
             capital: "Katima Mulilo",
-            population: "142,373"
+            population: "142,373",
+            employment: "4.7%"
         },
 
         NAER: {
             name: "Erongo",
             capital: "Swakopmund",
-            population: "240,206"
+            population: "240,206",
+            employment: "7.9%"
         },
 
         NAHA: {
             name: "Hardap",
             capital: "Mariental",
-            population: "106,680"
+            population: "106,680",
+            employment: "3.5%"
         },
 
         NAKA: {
             name: "Karas",
             capital: "Keetmanshoop",
-            population: "109,893"
+            population: "109,893",
+            employment: "3.6%"
         },
 
         NAKE: {
             name: "Kavango East",
             capital: "Rundu",
-            population: "109,893"
+            population: "109,893",
+            employment: "7.2%"
         },
 
         NAKH: {
             name: "Khomas",
             capital: "Windhoek",
-            population: "494,605"
+            population: "494,605",
+            employment: "16.4%"
         },
 
         NAKU: {
             name: "Kunene",
             capital: "Opuwo",
-            population: "120,762"
+            population: "120,762",
+            employment: "4.0%"
         },
 
         NAKW: {
             name: "Kavango West",
             capital: "Nkurenkuru",
-            population: "123,266"
+            population: "123,266",
+            employment: "4.1%"
         },
 
         NAOD: {
             name: "Otjozondjupa",
             capital: "Otjiwarongo",
-            population: "220,811"
+            population: "220,811",
+            employment: "7.3%"
         },
 
         NAOH: {
             name: "Omaheke",
             capital: "Gobabis",
-            population: "102,881"
+            population: "102,881",
+            employment: "3.4%"
         },
 
         NAON: {
             name: "Oshana",
             capital: "Oshakati",
-            population: "230,801"
+            population: "230,801",
+            employment: "7.6%"
         },
 
         NAOS: {
             name: "Omusati",
             capital: "Outapi",
-            population: "316,671"
+            population: "316,671",
+            employment: "10.5%"
         },
 
         NAOT: {
             name: "Oshikoto",
             capital: "Omuthiya",
-            population: "257,302"
+            population: "257,302",
+            employment: "8.5%"
         },
 
         NAOW: {
             name: "Ohangwena",
             capital: "Eenhana",
-            population: "337,729"
+            population: "337,729",
+            employment: "11.2%"
         }
     };
 
