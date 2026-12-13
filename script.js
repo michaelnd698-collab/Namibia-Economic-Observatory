@@ -694,72 +694,86 @@ function previousGalleryImage() {
     const regions = {
         NACA: {
             name: "Zambezi",
-            capital: "Katima Mulilo"
+            capital: "Katima Mulilo",
+            population: "80 000"
         },
 
         NAER: {
             name: "Erongo",
-            capital: "Swakopmund"
+            capital: "Swakopmund",
+            population: "10 000"
         },
 
         NAHA: {
             name: "Hardap",
-            capital: "Mariental"
+            capital: "Mariental",
+            population: "40 000"
         },
 
         NAKA: {
             name: "Karas",
-            capital: "Keetmanshoop"
+            capital: "Keetmanshoop",
+            population: "20 000"
         },
 
         NAKE: {
             name: "Kavango East",
-            capital: "Rundu"
+            capital: "Rundu",
+            population: "20 000"
         },
 
         NAKH: {
             name: "Khomas",
-            capital: "Windhoek"
+            capital: "Windhoek",
+            population: "70 000"
         },
 
         NAKU: {
             name: "Kunene",
-            capital: "Opuwo"
+            capital: "Opuwo",
+            population: "40 000"
         },
 
         NAKW: {
             name: "Kavango West",
-            capital: "Nkurenkuru"
+            capital: "Nkurenkuru",
+            population: "20 000"
         },
 
         NAOD: {
             name: "Otjozondjupa",
-            capital: "Otjiwarongo"
+            capital: "Otjiwarongo",
+            population: "20 000"
         },
 
         NAOH: {
             name: "Omaheke",
-            capital: "Gobabis"
+            capital: "Gobabis",
+            population: "30 000"
         },
 
         NAON: {
             name: "Oshana",
-            capital: "Oshakati"
+            capital: "Oshakati",
+            population: "55 000"
         },
 
         NAOS: {
             name: "Omusati",
-            capital: "Outapi"
+            capital: "Outapi",
+            population: "10 000"
         },
 
         NAOT: {
             name: "Oshikoto",
-            capital: "Omuthiya"
+            capital: "Omuthiya",
+            population: "44 000"
         },
 
         NAOW: {
             name: "Ohangwena",
-            capital: "Eenhana"
+            capital: "Eenhana",
+            population: "55 000"
         }
     };
 
