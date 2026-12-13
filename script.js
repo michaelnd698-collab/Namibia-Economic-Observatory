@@ -696,7 +696,7 @@ function previousGalleryImage() {
             name: "Zambezi",
             capital: "Katima Mulilo",
             population: "142,373",
-            employment: "4.7%"
+            employment: "4.8%"
         },
 
         NAER: {
