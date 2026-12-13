@@ -815,9 +815,8 @@ function previousGalleryImage() {
         // Update the regional information panel.
         updateText(fields.name, region.name);
         updateText(fields.capital, region.capital);
-
-        updateText(fields.population, "Data pending");
-        updateText(fields.employment, "Data pending");
+        updateText(fields.population, region.population);
+        updateText(fields.employment, region.employment);
         updateText(fields.development, "Data pending");
 
         updateText(
